@@ -10,7 +10,7 @@ export function getRandomColor() {
 export function getColorByName(name) {
     const colors = {
         green: '#2ecc71',
-        red: '#e74c3c',
+        red: '#fb1900ff',
         blue: '#2d93d6',
         black: '#000000ff'
     };
